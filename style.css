@@ -1,0 +1,544 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap');
+
+:root {
+    /* PALETA DO SITE: troque estas cores aqui se quiser mudar o tema inteiro */
+    --dark-green: #0A3323;
+    --moss-green: #839958;
+    --beige: #F7F4D5;
+    --rosy-brown: #D3968C;
+    --midnight-green: #105666;
+
+    --cream: var(--beige);
+    --cream-dark: var(--moss-green);
+    --pink: var(--rosy-brown);
+    --orange: var(--rosy-brown);
+    --blue: var(--midnight-green);
+    --green: var(--moss-green);
+    --brown: var(--dark-green);
+    --text: var(--dark-green);
+    --muted: #52634a;
+    --shadow: 0 8px 22px rgba(10, 51, 35, 0.16);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: var(--moss-green);
+    color: var(--text);
+    font-family: "DM Sans", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.55;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.container {
+    width: min(1100px, calc(100% - 32px));
+    margin: 0 auto;
+}
+
+header,
+footer {
+    background: var(--cream);
+}
+
+.nav {
+    min-height: 76px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.nav > div {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.nav > div a {
+    font-weight: 700;
+    font-size: 0.92rem;
+}
+
+.nav > div a:hover {
+    color: var(--midnight-green);
+}
+
+.brand {
+    color: var(--brown);
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+.pill {
+    display: inline-block;
+    padding: 11px 19px;
+    border-radius: 28px;
+    background: var(--brown);
+    color: white;
+    font-weight: 700;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.pill:hover {
+    background: var(--midnight-green);
+    transform: translateY(-2px);
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 410px;
+    margin: 30px 0 48px;
+    overflow: hidden;
+    border-radius: 28px;
+    background: var(--cream);
+    box-shadow: var(--shadow);
+}
+
+.hero > div:first-child {
+    align-self: center;
+    padding: 48px;
+}
+
+.hero small,
+.heading small {
+    color: var(--midnight-green);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+}
+
+.hero h1,
+.heading h1 {
+    margin: 14px 0;
+    color: var(--brown);
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    line-height: 1.1;
+}
+
+.hero h1 em {
+    color: var(--rosy-brown);
+}
+
+.hero p {
+    max-width: 440px;
+    margin: 0 0 24px;
+    color: var(--muted);
+}
+
+.hero-art {
+    display: grid;
+    place-items: center;
+    min-height: 410px;
+    background: linear-gradient(135deg, var(--moss-green), var(--midnight-green));
+}
+
+.stamp {
+    padding: 28px 36px;
+    border: 2px dashed rgba(89, 59, 44, 0.25);
+    border-radius: 28px;
+    background: var(--cream);
+    box-shadow: var(--shadow);
+    text-align: center;
+    transform: rotate(-4deg);
+}
+
+.stamp strong {
+    display: block;
+    margin: 5px 0;
+    color: var(--brown);
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 2.5rem;
+}
+
+.stamp small {
+    display: block;
+    margin-top: 10px;
+    padding: 6px 12px;
+    border-radius: 20px;
+    background: var(--brown);
+    color: white;
+}
+
+section#categorias {
+    padding: 8px 0 20px;
+}
+
+h2 {
+    margin: 0 0 22px;
+    color: var(--brown);
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 2rem;
+}
+
+.categories {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.categories a {
+    padding: 24px;
+    border: 1px solid var(--moss-green);
+    border-radius: 20px;
+    background: var(--cream);
+    box-shadow: var(--shadow);
+    transition: transform 0.2s;
+}
+
+.categories a:hover {
+    transform: translateY(-4px);
+}
+
+.categories b {
+    color: var(--midnight-green);
+    font-size: 0.8rem;
+}
+
+.categories h3 {
+    margin: 8px 0 4px;
+    color: var(--brown);
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 1.5rem;
+}
+
+.categories p {
+    margin: 0;
+    color: var(--muted);
+}
+
+.popular,
+.about {
+    margin: 44px 0;
+    padding: 30px;
+    border-radius: 24px;
+    background: var(--midnight-green);
+}
+
+.about {
+    background: var(--rosy-brown);
+}
+
+.about p {
+    max-width: 700px;
+    margin-bottom: 0;
+    color: var(--dark-green);
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.product-card {
+    overflow: hidden;
+    border: 1px solid var(--moss-green);
+    border-radius: 20px;
+    background: var(--cream);
+    box-shadow: var(--shadow);
+    transition: transform 0.2s;
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+}
+
+.product-art {
+    display: grid;
+    place-items: center;
+    height: 205px;
+    background: linear-gradient(135deg, var(--rosy-brown), var(--beige));
+    font-size: 5rem;
+}
+
+.product-card:nth-child(3n + 2) .product-art {
+    background: linear-gradient(135deg, var(--moss-green), var(--beige));
+}
+
+.product-card:nth-child(3n) .product-art {
+    background: linear-gradient(135deg, var(--midnight-green), var(--moss-green));
+}
+
+.product-body {
+    padding: 18px;
+}
+
+.product-body h3 {
+    margin: 0 0 7px;
+    color: var(--brown);
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 1.3rem;
+}
+
+.product-body p {
+    min-height: 48px;
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.93rem;
+}
+
+.product-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 16px;
+}
+
+.price {
+    color: var(--midnight-green);
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.small-button {
+    display: inline-block;
+    padding: 9px 13px;
+    border-radius: 22px;
+    background: var(--brown);
+    color: white;
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.small-button:hover {
+    background: var(--midnight-green);
+}
+
+.heading {
+    margin: 30px 0 25px;
+    padding: 34px 20px;
+    border-radius: 22px;
+    background: var(--cream);
+    text-align: center;
+}
+
+.heading h1 {
+    margin: 10px 0;
+    font-size: clamp(2rem, 4vw, 2.8rem);
+}
+
+.heading p {
+    margin: 0;
+    color: var(--muted);
+}
+
+.filters {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.filters input,
+.filters select {
+    width: 100%;
+    min-width: 0;
+    padding: 13px 15px;
+    border: 1px solid var(--moss-green);
+    border-radius: 12px;
+    background: var(--cream);
+    color: var(--text);
+    font: inherit;
+}
+
+.detail {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 32px;
+    padding: 28px;
+    border-radius: 24px;
+    background: var(--cream);
+    box-shadow: var(--shadow);
+}
+
+.detail-art {
+    display: grid;
+    place-items: center;
+    min-height: 380px;
+    border-radius: 18px;
+    background: linear-gradient(135deg, var(--rosy-brown), var(--beige));
+    font-size: 8rem;
+}
+
+.detail h1 {
+    margin: 10px 0;
+    color: var(--brown);
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(2rem, 4vw, 2.8rem);
+}
+
+.detail p {
+    color: var(--muted);
+}
+
+.detail .price {
+    color: var(--midnight-green);
+    font-size: 1.3rem;
+}
+
+.back {
+    display: inline-block;
+    margin: 26px 0 18px;
+    color: var(--brown);
+    font-weight: 700;
+}
+
+footer {
+    margin-top: 45px;
+    padding: 24px 0;
+    color: var(--muted);
+}
+
+@media (max-width: 800px) {
+    .hero,
+    .detail {
+        grid-template-columns: 1fr;
+    }
+
+    .hero > div:first-child {
+        padding: 36px;
+    }
+
+    .hero-art {
+        min-height: 280px;
+    }
+
+    .categories,
+    .products {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .nav {
+        flex-wrap: wrap;
+        padding: 12px 0;
+    }
+}
+
+@media (max-width: 560px) {
+    .container {
+        width: calc(100% - 22px);
+    }
+
+    .nav {
+        justify-content: center;
+    }
+
+    .nav > div {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 14px;
+    }
+
+    .nav .pill {
+        display: none;
+    }
+
+    .hero > div:first-child {
+        padding: 28px 22px;
+    }
+
+    .categories,
+    .products,
+    .filters {
+        grid-template-columns: 1fr;
+    }
+
+    .popular,
+    .about {
+        padding: 22px 16px;
+    }
+
+    .product-art {
+        height: 190px;
+    }
+
+    .detail {
+        padding: 16px;
+        gap: 20px;
+    }
+
+    .detail-art {
+        min-height: 280px;
+        font-size: 6rem;
+    }
+
+    .product-bottom {
+        flex-wrap: wrap;
+    }
+}
+
+/* Imagens dos produtos */
+.product-art {
+    height: 220px;
+    padding: 12px;
+    overflow: hidden;
+    background: var(--cream);
+}
+
+.product-art img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+}
+
+.detail-art {
+    overflow: hidden;
+    padding: 14px;
+}
+
+.detail-art img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-height: 440px;
+    object-fit: contain;
+    object-position: center;
+}
+
+/* Títulos menores e protegidos contra nomes compridos */
+.product-body h3 {
+    font-size: clamp(1rem, 1.15vw, 1.15rem);
+    line-height: 1.25;
+    min-height: 2.5em;
+    overflow-wrap: anywhere;
+    word-break: normal;
+}
+
+.product-body {
+    min-width: 0;
+}
+
+.product-bottom {
+    flex-wrap: wrap;
+}
+
+@media (max-width: 560px) {
+    .product-art {
+        height: 210px;
+    }
+
+    .product-body h3 {
+        font-size: 1.08rem;
+        min-height: 0;
+    }
+}
