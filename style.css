@@ -1,7 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap');
 
 :root {
-    /* PALETA DO SITE: troque estas cores aqui se quiser mudar o tema inteiro */
     --dark-green: #0A3323;
     --moss-green: #839958;
     --beige: #F7F4D5;
@@ -485,7 +484,7 @@ footer {
     }
 }
 
-/* Imagens dos produtos */
+
 .product-art {
     height: 220px;
     padding: 12px;
@@ -515,7 +514,7 @@ footer {
     object-position: center;
 }
 
-/* Títulos menores e protegidos contra nomes compridos */
+
 .product-body h3 {
     font-size: clamp(1rem, 1.15vw, 1.15rem);
     line-height: 1.25;

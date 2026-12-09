@@ -7,7 +7,7 @@ class Produto {
         this.descricao = descricao;
         this.categoria = categoria;
         this.preco = preco;
-        this.imagem = imagem; // Nome do arquivo da foto dentro da pasta img. Deixe "" para usar o emoji.
+        this.imagem = imagem;
         this.emoji = emoji;
         this.popular = popular;
     }
@@ -33,9 +33,7 @@ class Produto {
 }
 
 window.addEventListener("load", function() {
-    // CADASTRO DOS PRODUTOS:
-    // Para trocar uma foto, coloque o arquivo na pasta "img" e altere o nome abaixo.
-    // Exemplo: "classic-cinnamon.jpg". Se ainda não tiver foto, use "" para mostrar o emoji.
+    
     const p1 = new Produto(1, "Strawberry Milk", "Milk-shake cremoso de morango com calda artesanal, pedaços da fruta e chantilly.", "classicos", 14.00, "strawberrymilk.jpg", "", true);
     const p2 = new Produto(2, "Matcha Boba", "Chá verde matcha gelado e cremoso com pérolas de tapioca.", "especiais", 16.50, "matchadrink.jpg", "", true);
     const p3 = new Produto(3, "Berry Matcha Swirl", "Camadas de creme de mirtilo, leite gelado e matcha selecionado.", "especiais", 17.00, "purpledrink.jpg", "", true);
